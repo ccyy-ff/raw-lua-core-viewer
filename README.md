@@ -74,3 +74,5 @@ and cache/view loading. Long GDB and SQLite import stages emit a heartbeat every
 Strings remain in object records and samples, and string keys remain as labels
 on non-string value edges. No edge whose target is a string is written to the
 TSV.
+
+上述内容由AI总结
